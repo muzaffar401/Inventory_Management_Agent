@@ -1,4 +1,4 @@
-# 🛍️ E-Commerce Agent System
+# 🛍️ Inventory Agent System
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3.11+-blue.svg" alt="Python Version">
@@ -45,8 +45,8 @@ OPENAI_API_KEY=your_openai_api_key_here
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd ecom_agent
+   git clone https://github.com/muzaffar401/Inventory_Management_Agent
+   cd Inventory_Management_Agent
    ```
 
 2. **Install dependencies**
@@ -129,10 +129,6 @@ graph TD
 ecom_agent/
 ├── inventory_agent.py      # Main inventory management agent
 ├── inventory.json          # Inventory data storage
-├── orders.json            # Orders data storage
-├── simple_ecom_agents.py   # Simple agent implementations
-├── ecom_multi_agent.py     # Multi-agent system
-├── main.py                # Bank agent demo
 ├── pyproject.toml         # Project configuration
 └── README.md              # This file
 ```
@@ -267,7 +263,7 @@ For support and questions:
 
 - **Documentation**: Check this README and inline code comments
 - **Issues**: Open an issue on GitHub
-- **Email**: [Your contact email]
+- **Email**: ma9400667@gmail.com
 
 ## 🔮 Roadmap
 
